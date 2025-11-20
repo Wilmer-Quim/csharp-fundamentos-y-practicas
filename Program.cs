@@ -87,7 +87,31 @@ namespace CSharpHelloWorldApp
             Console.WriteLine(tuble2);// imprime la tupla completa
             Console.WriteLine(myTuple);// imprime la tupla completa
 
+            /*                    ┏━━━✦❘༻༺❘✦━━━┓
+                                * ┃    BUCLES   ┃
+                                * ┗━━━✦❘༻༺❘✦━━━┛*/
 
+            for (int i = 0; i < 10; i++)// bucle for que recorre el array myArray
+            {
+                Console.WriteLine(i);// imprime el valor de i en cada iteración
+            }
+
+            foreach (var myItem in myArray)// bucle foreach que recorre el array myArray
+            {
+                Console.WriteLine(myItem);// imprime el valor de fruta en cada iteración
+            }
+
+            foreach (var myItem in myDictionary)// bucle foreach que recorre el diccionario myDictionary
+            {
+                Console.WriteLine(myItem);// imprime el par clave-valor en cada iteración
+            }
+
+            foreach (var myItem in mySet)// bucle foreach que recorre el conjunto mySet
+            {
+                Console.WriteLine(myItem);// imprime el valor de myItem en cada iteración
+            }
+            
+            
         }
     }
 }

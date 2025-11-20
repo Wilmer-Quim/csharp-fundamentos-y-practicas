@@ -1,0 +1,14 @@
+c:\Users\WilChess\Desktop\CSharpForCmd\bin\Debug\net10.0\CSharpForCmd.exe
+c:\Users\WilChess\Desktop\CSharpForCmd\bin\Debug\net10.0\CSharpForCmd.deps.json
+c:\Users\WilChess\Desktop\CSharpForCmd\bin\Debug\net10.0\CSharpForCmd.runtimeconfig.json
+c:\Users\WilChess\Desktop\CSharpForCmd\bin\Debug\net10.0\CSharpForCmd.dll
+c:\Users\WilChess\Desktop\CSharpForCmd\bin\Debug\net10.0\CSharpForCmd.pdb
+c:\Users\WilChess\Desktop\CSharpForCmd\obj\Debug\net10.0\CSharpForCmd.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\WilChess\Desktop\CSharpForCmd\obj\Debug\net10.0\CSharpForCmd.AssemblyInfoInputs.cache
+c:\Users\WilChess\Desktop\CSharpForCmd\obj\Debug\net10.0\CSharpForCmd.AssemblyInfo.cs
+c:\Users\WilChess\Desktop\CSharpForCmd\obj\Debug\net10.0\CSharpForCmd.csproj.CoreCompileInputs.cache
+c:\Users\WilChess\Desktop\CSharpForCmd\obj\Debug\net10.0\CSharpForCmd.dll
+c:\Users\WilChess\Desktop\CSharpForCmd\obj\Debug\net10.0\refint\CSharpForCmd.dll
+c:\Users\WilChess\Desktop\CSharpForCmd\obj\Debug\net10.0\CSharpForCmd.pdb
+c:\Users\WilChess\Desktop\CSharpForCmd\obj\Debug\net10.0\CSharpForCmd.genruntimeconfig.cache
+c:\Users\WilChess\Desktop\CSharpForCmd\obj\Debug\net10.0\ref\CSharpForCmd.dll

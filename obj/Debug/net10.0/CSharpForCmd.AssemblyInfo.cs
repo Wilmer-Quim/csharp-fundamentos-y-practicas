@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CSharpForCmd")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+538051b08cd2a3d662b94b88456578622860c2dd")]
 [assembly: System.Reflection.AssemblyProductAttribute("CSharpForCmd")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CSharpForCmd")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

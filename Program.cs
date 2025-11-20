@@ -51,6 +51,43 @@ namespace CSharpHelloWorldApp
             Console.WriteLine(mensajeConstante);// imprime el valor de mensajeConstante en la consola
                                                 //con const no se puede cambiar el valor de la variable después de su declaración
                                                 //con const a diferencia de var, el valor debe ser asignado en el momento de la declaración
+
+            /*                    ┏━━━✦❘༻༺❘✦━━━┓
+                                * ┃  ESTRUCTURA ┃
+                                * ┗━━━✦❘༻༺❘✦━━━┛*/
+
+
+            var myArray = new string[] { "Manzana", "Banana", "Cereza" };// declara un array de cadenas llamado myArray
+            Console.WriteLine(myArray.Length);// imprime la longitud del array (3)
+            Console.WriteLine(string.Join(", ", myArray));
+            Console.WriteLine(myArray[0]);// imprime el primer elemento del array (Manzana)
+
+            myArray[2] = "Naranja";// cambia el tercer elemento del array a Naranja
+            Console.WriteLine(myArray[2]);// imprime el tercer elemento del array (Naranja
+
+
+            var myDictionary = new Dictionary<string, int>// declara un diccionario llamado myDictionary
+            {
+                {"Uno", 1 },
+                {"Dos", 2 },
+                {"Tres", 3 }
+            };
+
+            Console.WriteLine(myDictionary["Dos"]);// imprime el valor asociado a la clave "Dos" (2)
+            myDictionary["Tres"] = 33;// cambia el valor asociado a la clave "Tres" a 33
+            Console.WriteLine(myDictionary["Tres"]);// imprime el valor asociado a la clave "Tres
+
+            var mySet = new HashSet<string> { "Cero", "Dos", "Teres", "Dos" };// declara un conjunto llamado mySet
+            //HshSet no permite elementos duplicados
+            Console.WriteLine(mySet.Count);// imprime la cantidad de elementos en el conjunto (3)
+
+            var myTuple = (Nombre: "Juan", Edad: 30, Ciudad: "Madrid");// declara una tupla llamada myTuple
+            var tuble2 = ("Manzana", "pedrito", "juanito");// declara una tupla sin nombres de elementos
+
+            Console.WriteLine(tuble2);// imprime la tupla completa
+            Console.WriteLine(myTuple);// imprime la tupla completa
+
+
         }
     }
 }

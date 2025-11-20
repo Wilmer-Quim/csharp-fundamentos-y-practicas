@@ -111,7 +111,27 @@ namespace CSharpHelloWorldApp
                 Console.WriteLine(myItem);// imprime el valor de myItem en cada iteración
             }
             
-            
+            /*                    ┏━━━✦❘༻༺❘✦━━━┓
+                                * ┃   Flujos    ┃
+                                * ┗━━━✦❘༻༺❘✦━━━┛*/
+
+            int myInt = 10;// declara una variable entera llamada myInt y le asigna el valor 10
+            bool myBool = true;// declara una variable booleana llamada myBool y le asigna el valor true
+            if (myInt == 11 && myBool == true)//la estructura if evalua si my Int es igual a 11
+            {
+                Console.WriteLine("El valor de myInt es 11");// si la condición es verdadera, imprime el valor de myInt
+            }
+            else if (myInt == 12 || myBool == false)
+            {
+                Console.WriteLine("El valor de myInt es 12");
+            }
+            else
+            {
+                Console.WriteLine("El valor de myInt no es 11");// si la condición es falsa, imprime el valor de myInt  
+            }
+
+
+
         }
     }
 }

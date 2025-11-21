@@ -139,7 +139,17 @@ namespace CSharpHelloWorldApp
             Console.WriteLine("El valor devuelto es: " + MyFunctionWithReturnValue(5, 10));// llama a la función MyFunctionWithReturnValue y imprime el valor devuelto
         
         
+        /*                    ┏━━━✦❘༻༺❘✦━━━┓
+                            * ┃   CLASES    ┃
+                            * ┗━━━✦❘༻༺❘✦━━━┛*/
+
+            var myclass = new MyClass("Wilmer");// crea una instancia de la clase MyClass
+            myclass.myName = "Wilmer Quim";// asigna un valor al atributo myName de la instancia myclass
+            Console.WriteLine(myclass.myName);
         }
+
+
+
         // definición de una función llamada MyFunction
         static void MyFunction()// las funciones se definen fuera del Main
         {
@@ -155,5 +165,17 @@ namespace CSharpHelloWorldApp
         {
             return a + b;// devuelve la suma de a y b
         }
-    }
+        
+
+
+        class MyClass// definicion de una clase llama da MyClass, class sirve para crear objetos, por ejemplo un coche, una persona, etc.
+        {
+            public string myName {get; set; }// atributo de la clase MyClass
+        
+            public MyClass(string myCurrentName )// constructor de la clase MyClass
+            {
+                myName = myCurrentName;// asigna un valor al atributo nombre
+            }
+        }
+    }    
 }

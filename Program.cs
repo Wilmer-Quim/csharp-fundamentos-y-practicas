@@ -130,8 +130,30 @@ namespace CSharpHelloWorldApp
                 Console.WriteLine("El valor de myInt no es 11");// si la condición es falsa, imprime el valor de myInt  
             }
 
-
-
+            /*                    ┏━━━✦❘༻༺❘✦━━━┓
+                                * ┃  FUNCIONES  ┃
+                                * ┗━━━✦❘༻༺❘✦━━━┛*/
+            
+            MyFunction();// llama a la función MyFunction
+            MyFunctionWithParameters("Hola desde los parámetros", 42);// llama a la función MyFunctionWithParameters con argumentos
+            Console.WriteLine("El valor devuelto es: " + MyFunctionWithReturnValue(5, 10));// llama a la función MyFunctionWithReturnValue y imprime el valor devuelto
+        
+        
+        }
+        // definición de una función llamada MyFunction
+        static void MyFunction()// las funciones se definen fuera del Main
+        {
+        Console.WriteLine("Esta es una función de ejemplo");
+        }
+        // definición de una función llamada MyFunctionWithParameters que recibe dos parámetros
+        static void MyFunctionWithParameters(string mensaje, int numero)// las funciones se definen fuera del Main
+        {
+            Console.WriteLine("Mensaje: " + mensaje + ", Número: " + numero);
+        }
+        // definición de una función llamada MyFunctionWithReturnValue que recibe dos parámetros y devuelve un valor entero
+        static int MyFunctionWithReturnValue(int a, int b)
+        {
+            return a + b;// devuelve la suma de a y b
         }
     }
 }
